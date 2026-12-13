@@ -2,4 +2,4 @@
 
 Discord 👇
 
-[**https://discord.gg/HzYpMfDSF9**](url)
+[https://discord.gg/HzYpMfDSF9](url)
